@@ -1,0 +1,39 @@
+[package]
+name = "certain-memory-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT OR Apache-2.0"
+description = "Certificate over a memory-lattice store: a query returns a value only when every preferred repair under a declared partial priority agrees; otherwise NotDetermined, with disagreeing version digests on the receipt chain."
+repository = "https://github.com/SuperInstance/certain-memory-cert"
+homepage = "https://github.com/SuperInstance/certain-memory-cert"
+readme = "README.md"
+publish = false
+keywords = ["memory", "crdt", "local-first", "certificates", "determinism"]
+categories = ["data-structures", "cryptography"]
+exclude = ["target/", "target-msrv/"]
+
+[lib]
+name = "certain_memory_cert"
+path = "src/lib.rs"
+
+[[example]]
+name = "summary"
+path = "examples/summary.rs"
+
+[[test]]
+name = "kills"
+path = "tests/kills.rs"
+
+[[test]]
+name = "battery"
+path = "tests/battery.rs"
+
+[[test]]
+name = "freeze"
+path = "tests/freeze.rs"
+
+[dependencies]
+memory-lattice = "=0.1.0"
+receipt-ledger = "=0.1.0"
+honest-core = { version = "=0.1.2", default-features = false }
