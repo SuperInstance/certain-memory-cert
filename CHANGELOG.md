@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2027-01-01
+
+Prose hygiene patch. No code change. Present-tense unpublished claims
+are corrected to publication truth: `certain-memory-cert` 0.1.0 is live on crates.io.
+Historical build-session measurements and dated HTTP 404 records stay.
+`src/` and `tests/` are unchanged.
+
 ## 0.1.0
 
 - Keep every memory version that no other version outranks under a
@@ -13,4 +20,4 @@
 - Fail verification of a stored PASS when re-derived repairs disagree.
 - Compose `memory-lattice` 0.1.0 without treating its last-writer-wins
   digest as the certain answer.
-- Unpublished. `publish = false`.
+- Unpublished at the 0.1.0 session. `publish = false` at that session. Subsequently published on crates.io.
