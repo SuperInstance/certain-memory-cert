@@ -76,7 +76,7 @@ That is internal consistency. It is not a plain OK.
 - `honest-core` 0.1.2 supplies the closed verdict vocabulary.
 
 MSRV is 1.70, inherited from `memory-lattice` 0.1.0. The crate has no
-third-party dependencies beyond those composed crates. `publish = false`.
+third-party dependencies beyond those composed crates. `publish = false` at the 0.1.0 session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
 
 ## Limits
 
@@ -92,3 +92,7 @@ not inspect the claimed CertMem source tree.
 Pre-registration: `PRE-REGISTRATION.md`, sha256
 `d2be143ff1fa3d8b9ed5b281d3c328eaffee2aa492e59370781453f06fcb7c73`.
 The kill text was frozen before the first test and was not retuned.
+
+## License
+
+MIT OR Apache-2.0 — see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).

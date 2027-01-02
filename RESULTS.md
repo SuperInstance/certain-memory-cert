@@ -1,6 +1,6 @@
 # RESULTS — certain-memory-cert 0.1.0
 
-Measured 2027-01-01. Local runs on this machine. Nothing published.
+Measured 2027-01-01. Local runs on this machine. Nothing published in that session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
 
 Pre-registration: `PRE-REGISTRATION.md`
 sha256 `d2be143ff1fa3d8b9ed5b281d3c328eaffee2aa492e59370781453f06fcb7c73`
@@ -77,4 +77,4 @@ world.
 CertMem paper numbers in `docs/source/certmem-arxiv-2612.24625.md` were
 not re-measured. The claimed CertMem source tree was not inspected.
 
-`publish = false`.
+`publish = false` at the 0.1.0 session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
